@@ -1,0 +1,933 @@
+body {
+  background-color: rgb(24, 24, 24);
+}
+
+.bookingPage {
+  min-height: 690px;
+  padding: clamp(56px, 5vw, 94px) clamp(20px, 7.2vw, 134px) 84px;
+  background-color: rgb(24, 24, 24);
+  color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bookingContainer {
+  width: min(100%, 1585px);
+  margin: 0 auto;
+}
+
+.bookingIntro {
+  margin-bottom: clamp(54px, 5.2vw, 96px);
+}
+
+.bookingTitle {
+  margin: 0 0 16px;
+  font-family: "Arial Black", Impact, sans-serif;
+  font-size: clamp(2.5rem, 3.25vw, 3.75rem);
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.bookingSubtitle {
+  margin: 0;
+  font-size: clamp(1rem, 1.15vw, 1.25rem);
+}
+
+.bookingLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(250px, 16vw, 300px);
+  gap: clamp(30px, 3.4vw, 64px);
+  align-items: start;
+}
+
+.scheduleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgb(83, 83, 83);
+}
+
+.scheduleHeader h2,
+.servicePanel h2,
+.customerStep h2 {
+  margin: 0;
+  font-family: "Arial Black", Impact, sans-serif;
+  font-size: clamp(1rem, 1.25vw, 1.4rem);
+  font-weight: 900;
+}
+
+.timezoneControl {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: rgb(174, 174, 174);
+  font-size: clamp(0.7rem, 0.9vw, 0.95rem);
+  white-space: nowrap;
+}
+
+.scheduleColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: clamp(26px, 4vw, 72px);
+  padding-top: 20px;
+}
+
+.calendarHeader {
+  display: grid;
+  grid-template-columns: 36px 1fr 36px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendarHeader h3 {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(0.95rem, 1.15vw, 1.2rem);
+  font-weight: 500;
+}
+
+.monthButton {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  background: transparent;
+  color: rgb(225, 225, 225);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.monthButton:disabled {
+  color: rgb(94, 94, 94);
+  cursor: default;
+}
+
+.calendarWeekdays,
+.calendarDays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  text-align: center;
+}
+
+.calendarWeekdays {
+  margin-bottom: 8px;
+  color: rgb(168, 168, 168);
+  font-size: clamp(0.7rem, 0.92vw, 1rem);
+}
+
+.calendarDays {
+  row-gap: 4px;
+}
+
+.calendarDay {
+  display: grid;
+  width: min(100%, 48px);
+  aspect-ratio: 1;
+  place-items: center;
+  justify-self: center;
+}
+
+.calendarDay {
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: rgb(229, 229, 229);
+  font: inherit;
+  font-size: clamp(0.75rem, 0.95vw, 1rem);
+}
+
+.calendarDay:hover:not(:disabled),
+.calendarDay:focus-visible {
+  outline: 1px solid rgb(177, 182, 255);
+  outline-offset: 1px;
+}
+
+.calendarDay:disabled {
+  color: rgb(104, 104, 104);
+  cursor: default;
+}
+
+.calendarDay[aria-pressed="true"] {
+  background-color: rgb(177, 182, 255);
+  color: rgb(25, 25, 25);
+}
+
+.availabilitySection h3 {
+  min-height: 2.8em;
+  margin: 0 0 12px;
+  font-size: clamp(0.9rem, 1vw, 1.1rem);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.timeChoices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.timeSlot {
+  min-width: 112px;
+  padding: 10px 14px;
+  border: 1px solid rgb(111, 111, 111);
+  border-radius: 3px;
+  background-color: transparent;
+  color: rgb(255, 255, 255);
+  font: inherit;
+}
+
+.timeSlot:hover,
+.timeSlot[aria-pressed="true"] {
+  border-color: rgb(177, 182, 255);
+  background-color: rgb(177, 182, 255);
+  color: rgb(25, 25, 25);
+}
+
+.bookingStatus {
+  margin: 0;
+  color: rgb(208, 208, 208);
+  font-size: clamp(0.85rem, 1vw, 1rem);
+  line-height: 1.5;
+}
+
+.availabilityButton {
+  margin-top: 18px;
+  padding: 11px 22px;
+  border: 0;
+  border-radius: 3px;
+  background-color: rgb(241, 80, 52);
+  color: rgb(30, 30, 30);
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+.availabilityButton:hover,
+.availabilityButton:focus-visible {
+  background-color: rgb(255, 103, 75);
+}
+
+.servicePanel {
+  display: flex;
+  flex-direction: column;
+  min-height: 285px;
+}
+
+.servicePanel h2 {
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgb(83, 83, 83);
+  margin-bottom: 18px;
+}
+
+.detailsToggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: rgb(173, 173, 173);
+  font: inherit;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.detailsArrow {
+  font-size: 1.25rem;
+  transition: transform 0.15s ease;
+}
+
+.detailsToggle[aria-expanded="true"] .detailsArrow {
+  transform: rotate(180deg);
+}
+
+.serviceDetails {
+  padding: 8px 0;
+  color: rgb(210, 210, 210);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.serviceDetails p {
+  margin: 0 0 8px;
+}
+
+.serviceDuration,
+.servicePrice {
+  color: rgb(166, 166, 166);
+}
+
+.demoNote {
+  margin: auto 0 14px;
+  padding-top: 22px;
+  color: rgb(155, 155, 155);
+  font-size: 0.75rem;
+  line-height: 1.45;
+}
+
+.bookingNext,
+.backButton {
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 3px;
+  font: inherit;
+  font-size: 0.95rem;
+}
+
+.bookingNext {
+  width: 100%;
+  background-color: rgb(241, 80, 52);
+  color: rgb(30, 30, 30);
+}
+
+.bookingNext:hover:not(:disabled),
+.bookingNext:focus-visible:not(:disabled) {
+  background-color: rgb(255, 103, 75);
+}
+
+.bookingNext:disabled {
+  background-color: rgb(170, 170, 170);
+  color: rgb(75, 75, 75);
+  cursor: not-allowed;
+}
+
+.customerStep {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 56px);
+  border: 1px solid rgb(72, 72, 72);
+  background-color: rgb(29, 29, 29);
+}
+
+.customerStep h2 {
+  margin-bottom: 12px;
+}
+
+.bookingSummary {
+  margin-bottom: 26px;
+  color: rgb(204, 204, 204);
+}
+
+.customerFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.customerField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.customerField label {
+  margin: 0;
+  color: rgb(218, 218, 218);
+  font-size: 0.9rem;
+}
+
+.customerField input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid rgb(92, 92, 92);
+  background-color: rgb(17, 17, 17);
+  color: white;
+  font: inherit;
+}
+
+.customerActions {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.customerActions .bookingNext {
+  width: auto;
+  min-width: 190px;
+}
+
+.backButton {
+  border: 1px solid rgb(116, 116, 116);
+  background: transparent;
+  color: rgb(255, 255, 255);
+}
+
+.backButton:hover,
+.backButton:focus-visible {
+  background-color: rgb(51, 51, 51);
+}
+
+.bookingPage button:focus-visible,
+.bookingPage select:focus-visible,
+.bookingPage input:focus-visible {
+  outline: 2px solid rgb(177, 182, 255);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .bookingPage {
+    min-height: 620px;
+  }
+
+  .bookingLayout {
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 28px;
+  }
+
+  .scheduleColumns {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  .bookingPage {
+    padding: 52px 22px 64px;
+  }
+
+  .bookingIntro {
+    margin-bottom: 48px;
+  }
+
+  .bookingLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .servicePanel {
+    min-height: 0;
+    padding-top: 24px;
+    border-top: 1px solid rgb(83, 83, 83);
+  }
+
+  .demoNote {
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .bookingPage {
+    padding: 42px 16px 52px;
+  }
+
+  .bookingTitle {
+    font-size: clamp(2.1rem, 9vw, 2.7rem);
+  }
+
+  .scheduleHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .scheduleColumns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .availabilitySection h3 {
+    min-height: 0;
+  }
+
+  .customerFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .customerActions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+
+  .customerActions .bookingNext {
+    width: 100%;
+  }
+}
+
+.navMenuContent {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-width: 0;
+}
+
+.menuCheck {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.menuToggleLabel {
+  display: none;
+}
+
+.menuCheck:focus-visible + .menuToggleLabel {
+  outline: 2px solid rgb(177, 182, 255);
+  outline-offset: 3px;
+}
+
+.dateChoice,
+.timeChoice {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.calendarPast {
+  color: rgb(104, 104, 104);
+}
+
+.calendarDay[for] {
+  cursor: pointer;
+}
+
+.calendarDay[for]:hover {
+  outline: 1px solid rgb(177, 182, 255);
+  outline-offset: 1px;
+}
+
+.dateChoice:focus-visible ~ .scheduleArea .calendarDay[for] {
+  outline: none;
+}
+
+#date19:focus-visible ~ .scheduleArea .dateFor19,
+#date20:focus-visible ~ .scheduleArea .dateFor20,
+#date21:focus-visible ~ .scheduleArea .dateFor21,
+#date22:focus-visible ~ .scheduleArea .dateFor22,
+#date23:focus-visible ~ .scheduleArea .dateFor23,
+#date24:focus-visible ~ .scheduleArea .dateFor24,
+#date25:focus-visible ~ .scheduleArea .dateFor25,
+#date26:focus-visible ~ .scheduleArea .dateFor26,
+#date27:focus-visible ~ .scheduleArea .dateFor27,
+#date28:focus-visible ~ .scheduleArea .dateFor28,
+#date29:focus-visible ~ .scheduleArea .dateFor29,
+#date30:focus-visible ~ .scheduleArea .dateFor30,
+.timeChoice:focus-visible + .timeSlot {
+  outline: 2px solid rgb(177, 182, 255);
+  outline-offset: 2px;
+}
+
+#date19:checked ~ .scheduleArea .dateFor19,
+#date20:checked ~ .scheduleArea .dateFor20,
+#date21:checked ~ .scheduleArea .dateFor21,
+#date22:checked ~ .scheduleArea .dateFor22,
+#date23:checked ~ .scheduleArea .dateFor23,
+#date24:checked ~ .scheduleArea .dateFor24,
+#date25:checked ~ .scheduleArea .dateFor25,
+#date26:checked ~ .scheduleArea .dateFor26,
+#date27:checked ~ .scheduleArea .dateFor27,
+#date28:checked ~ .scheduleArea .dateFor28,
+#date29:checked ~ .scheduleArea .dateFor29,
+#date30:checked ~ .scheduleArea .dateFor30 {
+  background-color: rgb(177, 182, 255);
+  color: rgb(25, 25, 25);
+}
+
+.availabilityPanel {
+  display: none;
+}
+
+#date19:checked ~ .scheduleArea .availability19,
+#date20:checked ~ .scheduleArea .availability20,
+#date21:checked ~ .scheduleArea .availability21,
+#date22:checked ~ .scheduleArea .availability22,
+#date23:checked ~ .scheduleArea .availability23,
+#date24:checked ~ .scheduleArea .availability24,
+#date25:checked ~ .scheduleArea .availability25,
+#date26:checked ~ .scheduleArea .availability26,
+#date27:checked ~ .scheduleArea .availability27,
+#date28:checked ~ .scheduleArea .availability28,
+#date29:checked ~ .scheduleArea .availability29,
+#date30:checked ~ .scheduleArea .availability30 {
+  display: block;
+}
+
+.availabilityPanel h3 {
+  min-height: 2.8em;
+  margin: 0 0 12px;
+  font-size: clamp(0.9rem, 1vw, 1.1rem);
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.timeSlot {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.timeChoice:checked + .timeSlot {
+  border-color: rgb(177, 182, 255);
+  background-color: rgb(177, 182, 255);
+  color: rgb(25, 25, 25);
+}
+
+.availabilityButton {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.availabilityButton:focus-visible,
+.bookingNextLink:focus-visible,
+.backButton:focus-visible {
+  outline: 2px solid rgb(177, 182, 255);
+  outline-offset: 3px;
+}
+
+.bookingNextDisabled {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 18px;
+  border-radius: 3px;
+  background-color: rgb(170, 170, 170);
+  color: rgb(75, 75, 75);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.bookingNextLink {
+  display: none;
+  text-align: center;
+  text-decoration: none;
+}
+
+.bookingLayout:has(#date20:checked):has(#availability20 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date21:checked):has(#availability21 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date23:checked):has(#availability23 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date24:checked):has(#availability24 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date25:checked):has(#availability25 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date27:checked):has(#availability27 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date28:checked):has(#availability28 .timeChoice:checked)
+  .bookingNextLink,
+.bookingLayout:has(#date30:checked):has(#availability30 .timeChoice:checked)
+  .bookingNextLink {
+  display: block;
+}
+
+.bookingLayout:has(#date20:checked):has(#availability20 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date21:checked):has(#availability21 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date23:checked):has(#availability23 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date24:checked):has(#availability24 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date25:checked):has(#availability25 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date27:checked):has(#availability27 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date28:checked):has(#availability28 .timeChoice:checked)
+  .bookingNextDisabled,
+.bookingLayout:has(#date30:checked):has(#availability30 .timeChoice:checked)
+  .bookingNextDisabled {
+  display: none;
+}
+
+.serviceName {
+  margin: 0 0 4px;
+  color: rgb(230, 230, 230);
+  font-size: clamp(0.9rem, 1vw, 1.05rem);
+}
+
+.serviceDetails {
+  display: block;
+}
+
+.serviceDetails summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.serviceDetails summary::-webkit-details-marker {
+  display: none;
+}
+
+.serviceDetails[open] .detailsArrow {
+  transform: rotate(180deg);
+}
+
+.serviceDetails > p {
+  margin: 8px 0;
+  color: rgb(190, 190, 190);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.serviceDetails > .serviceDuration,
+.serviceDetails > .servicePrice {
+  color: rgb(155, 155, 155);
+}
+
+.demoNote {
+  margin-top: 24px;
+}
+
+.customerStep {
+  margin-top: 100px;
+  scroll-margin-top: 100px;
+}
+
+.customerStep h2 {
+  margin-bottom: 12px;
+}
+
+.customerField input {
+  width: 100%;
+}
+
+.backButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+}
+
+.bookingDisclosure {
+  margin: 16px 0 0;
+  color: rgb(165, 165, 165);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 767.98px) {
+  .menuToggleLabel {
+    display: inline-flex !important;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 40px;
+    margin-left: auto;
+  }
+
+  .navMenuContent {
+    display: none;
+    flex-basis: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    padding-top: 12px;
+  }
+
+  .menuCheck:checked ~ .navMenuContent {
+    display: flex;
+  }
+
+  .navMenuContent .navLinks {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .navMenuContent .navActions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 8px 0 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .bookingPage {
+    padding: 32px 12px 40px;
+  }
+
+  .bookingIntro {
+    margin-bottom: 32px;
+  }
+
+  .bookingTitle {
+    font-size: clamp(1.55rem, 8vw, 1.9rem);
+    overflow-wrap: anywhere;
+  }
+
+  .bookingSubtitle {
+    font-size: 0.9rem;
+  }
+
+  .timezoneControl {
+    display: block;
+    width: 100%;
+    font-size: 0.75rem;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .calendarHeader {
+    grid-template-columns: 28px minmax(0, 1fr) 28px;
+    margin-bottom: 12px;
+  }
+
+  .monthButton {
+    width: 28px;
+    height: 32px;
+    font-size: 1.75rem;
+  }
+
+  .calendarHeader h3 {
+    font-size: 0.9rem;
+  }
+
+  .calendarWeekdays {
+    font-size: 0.65rem;
+  }
+
+  .calendarDays {
+    row-gap: 2px;
+  }
+
+  .timeSlot {
+    min-width: 0;
+    flex: 1 1 88px;
+    padding: 8px 6px;
+    font-size: 0.85rem;
+  }
+
+  .customerStep {
+    padding: 20px 12px;
+  }
+
+  .customerActions .bookingNext {
+    min-width: 0;
+    padding: 9px 10px;
+    font-size: 0.85rem;
+    white-space: normal;
+  }
+}
+
+@keyframes booking-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes booking-pop {
+  0% {
+    transform: scale(0.88);
+  }
+  70% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes scroll-reveal {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.bookingIntro {
+  animation: booking-arrive 0.75s ease-out both;
+}
+.bookingTitle {
+  animation: booking-arrive 0.7s 0.08s ease-out both;
+}
+.bookingSubtitle {
+  animation: booking-arrive 0.65s 0.2s ease-out both;
+}
+.bookingLayout {
+  animation: booking-arrive 0.85s 0.12s ease-out both;
+}
+.scheduleHeader {
+  animation: booking-arrive 0.6s 0.2s ease-out both;
+}
+.servicePanel {
+  animation: booking-arrive 0.7s 0.3s ease-out both;
+}
+.servicePanel h2,
+.availabilitySection h3,
+.bookingStatus {
+  animation: booking-arrive 0.55s 0.32s ease-out both;
+}
+.calendarDay[for] {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+.calendarDay[for]:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 16px rgba(177, 182, 255, 0.35);
+}
+.timeSlot {
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    background-color 0.22s ease;
+}
+.timeSlot:hover,
+.timeChoice:checked + .timeSlot {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 6px 18px rgba(177, 182, 255, 0.24);
+}
+.timeChoice:checked + .timeSlot {
+  animation: booking-pop 0.38s ease-out;
+}
+.monthButton:not(:disabled):hover {
+  transform: scale(1.18) rotate(8deg);
+}
+.detailsArrow {
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.serviceDetails[open] > p {
+  animation: booking-arrive 0.35s ease-out both;
+}
+.customerStep {
+  animation: booking-arrive 0.65s ease-out both;
+}
+.bookingPage button:not(:disabled):active {
+  transform: scale(0.96);
+}
+.bookingNext:not(:disabled):hover {
+  transform: translateY(-3px) scale(1.015);
+  box-shadow: 0 8px 22px rgba(241, 80, 52, 0.3);
+}
+
+@supports (animation-timeline: view()) {
+  .bookingLayout,
+  .customerStep {
+    animation: scroll-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root * {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}

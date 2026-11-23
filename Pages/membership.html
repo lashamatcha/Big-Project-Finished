@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Membership Plans - BASE FIT</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="membership.css" />
+    <link rel="stylesheet" href="cart.css" />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-md navbar-dark"
+      aria-label="Main navigation"
+    >
+      <div class="container-fluid p-0">
+        <a
+          class="navbar-brand logo"
+          href="./index.html#home"
+          aria-label="BASE FIT home"
+        >
+          <img
+            src="../Photos/c837a6_4ab2db6cb7924a9dad99fc989c8cbd52~mv2.png"
+            alt="BASE FIT"
+            class="brandLogo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#baseFitNavbar"
+          aria-controls="baseFitNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="baseFitNavbar">
+          <ul class="navbar-nav navLinks mb-0">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./classes.html">Classes</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="./membership.html"
+                >Plans</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gaming.html">Gaming</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./community.html">Community</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html#contact">Contact</a>
+            </li>
+          </ul>
+          <div class="navActions">
+            <a href="./login.html" class="loginLink">
+              <svg
+                class="userIcon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2a5 5 0 105 5 5 5 0 00-5-5zm0 8a3 3 0 113-3 3 3 0 01-3 3zm0 4c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z"
+                />
+              </svg>
+              Log In
+            </a>
+            <a href="#cart" class="cartLink"
+              >CART <span class="cartCount">0</span></a
+            >
+            <a href="./membership.html" class="btn btn-primary navButton"
+              >Membership</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="membershipPage" id="plans">
+      <h1 class="membershipTitle">Choose Your Plan</h1>
+      <section class="membershipGrid" aria-label="Membership plans">
+        <article class="membershipCard">
+          <div class="planSummary">
+            <h2>Silver Membership</h2>
+            <p class="planPrice"><span>$</span>25</p>
+            <p class="planPeriod">Every month</p>
+            <p class="planDescription">Start with a trial for beginners</p>
+            <p class="planDuration">Valid for 2 months</p>
+            <a class="planButton" href="./index.html#contact">Buy Now</a>
+          </div>
+          <ul class="planFeatures">
+            <li>Silver Membership</li>
+            <li>Fitness Assessment</li>
+            <li>Locker Room with Showers</li>
+          </ul>
+        </article>
+
+        <article class="membershipCard">
+          <div class="planSummary">
+            <h2>Gold Membership</h2>
+            <p class="planPrice"><span>$</span>30</p>
+            <p class="planPeriod">Every month</p>
+            <p class="planDescription">Ideal for dedicated trainees</p>
+            <p class="planDuration">Valid for 12 months</p>
+            <a class="planButton" href="./index.html#contact">Buy Now</a>
+          </div>
+          <ul class="planFeatures">
+            <li>Unlimited Classes</li>
+            <li>Fitness Assessment</li>
+            <li>Locker Room with Showers</li>
+            <li>Free Parking</li>
+          </ul>
+        </article>
+
+        <article class="membershipCard featuredMembershipCard">
+          <span class="planBadge">Best Value</span>
+          <div class="planSummary">
+            <h2>Platinum Membership</h2>
+            <p class="planPrice"><span>$</span>40</p>
+            <p class="planPeriod">Every month</p>
+            <p class="planDescription">Perfect for committed trainers</p>
+            <a class="planButton" href="./index.html#contact">Buy Now</a>
+          </div>
+          <ul class="planFeatures">
+            <li>Unlimited Classes</li>
+            <li>Fitness Assessment</li>
+            <li>Locker Room with Showers</li>
+            <li>Free Parking</li>
+            <li>Guest Privileges</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer class="siteFooter membershipFooter">
+      <div class="footerTop">
+        <div class="footerBrand">
+          <h2 class="footerLogo">BASE <span>FIT</span></h2>
+          <a href="./booking.html" class="btn whitePillButton"
+            >Book a Trial Class Now</a
+          >
+        </div>
+
+        <div class="footerColumn">
+          <h3>VISIT US</h3>
+          <p>500 Terry Francine Street<br />San Francisco,<br />CA 94158</p>
+        </div>
+
+        <div class="footerColumn">
+          <h3>CONTACT</h3>
+          <p>Email: info@mysite.com</p>
+          <p>Tel: 123-456-7890</p>
+          <p>Fax: 123-456-7890</p>
+          <div class="socialIcons">
+            <a href="#;" class="socialIcon" aria-label="Instagram">📷</a>
+            <a href="#;" class="socialIcon" aria-label="Website">🌐</a>
+            <a href="#;" class="socialIcon" aria-label="Facebook">facebook</a>
+          </div>
+        </div>
+
+        <div class="footerColumn">
+          <h3>EXPLORE</h3>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./classes.html">Classes</a></li>
+            <li><a href="./membership.html">Plans</a></li>
+            <li><a href="./index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footerBottom">
+        <div class="legalLinks">
+          <a href="#;">Privacy Policy</a>
+          <span class="divider">|</span>
+          <a href="#;">Refund Policy</a>
+          <span class="divider">|</span>
+          <a href="#;">Terms & Conditions</a>
+          <span class="divider">|</span>
+          <a href="#;">Accessibility Statement</a>
+        </div>
+        <div class="copyright">
+          © 2035 by Base Fit Studio. Powered and Secured on Wix
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <div id="cart" class="cartModal">
+      <a href="#" class="cartBackdrop" aria-label="Close cart"></a>
+      <aside class="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <header class="cartHeader">
+          <h2 id="cartTitle">Cart <span class="cartItemCount">(0 items)</span></h2>
+          <a href="#" class="cartClose" aria-label="Close cart">X</a>
+        </header>
+        <p class="cartEmptyMessage">Your cart is empty.</p>
+      </aside>
+    </div>
+  </body>
+</html>

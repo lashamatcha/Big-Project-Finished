@@ -1,0 +1,327 @@
+body {
+  min-height: 100vh;
+  background-color: rgb(18, 18, 18);
+}
+
+.loginPage {
+  min-height: calc(100vh - 69px);
+  display: grid;
+  place-items: center;
+  padding: clamp(32px, 5vw, 72px);
+  background:
+    linear-gradient(rgba(18, 18, 18, 0.84), rgba(18, 18, 18, 0.84)),
+    url("../Photos/ww.avif") center 42% / cover no-repeat;
+}
+
+.loginCard {
+  width: min(1120px, 100%);
+  min-height: 620px;
+  display: grid;
+  grid-template-columns: minmax(0, 52%) minmax(0, 48%);
+  overflow: hidden;
+  border: 1px solid rgb(58, 58, 58);
+  background: rgb(24, 24, 24);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.38);
+}
+
+.loginFormPanel {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: clamp(28px, 4.5vw, 62px);
+}
+
+.backLink {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  color: rgb(170, 170, 170);
+  font-size: 0.82rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.backLink:hover,
+.backLink:focus-visible {
+  color: rgb(255, 255, 255);
+}
+
+.backLink span {
+  color: rgb(241, 90, 49);
+  font-size: 1.1rem;
+}
+
+.loginFormContent {
+  width: min(420px, 100%);
+  margin: auto;
+  padding: 26px 0 12px;
+}
+
+.loginEyebrow {
+  margin: 0 0 10px;
+  color: rgb(241, 90, 49);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+}
+
+.loginFormContent h1 {
+  margin: 0 0 8px;
+  font-family: "Arial Black", Impact, sans-serif;
+  font-size: clamp(2.5rem, 4.3vw, 4.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.loginIntro {
+  margin: 0 0 34px;
+  color: rgb(184, 184, 184);
+  font-size: 0.95rem;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.loginField {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.loginField label,
+.passwordLabel label {
+  color: rgb(238, 238, 238);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.loginField input {
+  width: 100%;
+  height: 52px;
+  border: 1px solid rgb(82, 82, 82);
+  border-radius: 0;
+  background: rgb(31, 31, 31);
+  color: rgb(255, 255, 255);
+  padding: 0 16px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.loginField input::placeholder {
+  color: rgb(130, 130, 130);
+}
+
+.loginField input:focus {
+  border-color: rgb(241, 90, 49);
+  background: rgb(35, 35, 35);
+  box-shadow: 0 0 0 3px rgba(241, 90, 49, 0.12);
+}
+
+.passwordLabel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.passwordLabel a {
+  color: rgb(241, 90, 49);
+  font-size: 0.78rem;
+  text-decoration: none;
+}
+
+.passwordLabel a:hover,
+.passwordLabel a:focus-visible {
+  text-decoration: underline;
+}
+
+.passwordField {
+  position: relative;
+}
+
+.passwordField input {
+  padding-right: 68px;
+}
+
+.passwordToggle {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  border: 0;
+  background: transparent;
+  color: rgb(170, 170, 170);
+  font-size: 0.76rem;
+  font-weight: 700;
+  transform: translateY(-50%);
+}
+
+.passwordToggle:focus-visible {
+  color: rgb(255, 255, 255);
+  outline: 2px solid rgb(241, 90, 49);
+  outline-offset: 3px;
+}
+
+.rememberOption {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 9px;
+  color: rgb(190, 190, 190);
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.rememberOption input {
+  width: 16px;
+  height: 16px;
+  accent-color: rgb(241, 90, 49);
+}
+
+.loginSubmit {
+  height: 54px;
+  border: 0;
+  background: rgb(229, 76, 56);
+  color: rgb(255, 255, 255);
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.loginSubmit:hover,
+.loginSubmit:focus-visible {
+  background: rgb(241, 90, 49);
+  box-shadow: 0 10px 24px rgba(229, 76, 56, 0.24);
+  transform: translateY(-2px);
+}
+
+.loginSubmit:focus-visible {
+  outline: 2px solid rgb(255, 255, 255);
+  outline-offset: 3px;
+}
+
+.signupPrompt {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 25px;
+  color: rgb(170, 170, 170);
+  font-size: 0.82rem;
+}
+
+.signupPrompt a {
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signupPrompt a:hover,
+.signupPrompt a:focus-visible {
+  color: rgb(241, 90, 49);
+}
+
+.loginImagePanel {
+  position: relative;
+  min-height: 620px;
+  overflow: hidden;
+  background: rgb(44, 44, 44);
+}
+
+.loginImagePanel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.82) contrast(1.08);
+}
+
+.imageShade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.05) 35%, rgba(0, 0, 0, 0.78) 100%),
+    linear-gradient(135deg, rgba(229, 76, 56, 0.12), transparent 55%);
+}
+
+.imageQuote {
+  position: absolute;
+  right: clamp(24px, 3vw, 44px);
+  bottom: clamp(28px, 4vw, 50px);
+  left: clamp(24px, 3vw, 44px);
+  color: rgb(255, 255, 255);
+}
+
+.imageQuote span {
+  display: block;
+  margin-bottom: 12px;
+  color: rgb(241, 90, 49);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+}
+
+.imageQuote p {
+  margin: 0;
+  font-family: "Arial Black", Impact, sans-serif;
+  font-size: clamp(1.7rem, 2.5vw, 2.75rem);
+  line-height: 1.02;
+}
+
+@media (max-width: 850px) {
+  .loginPage {
+    padding: 28px 20px;
+  }
+
+  .loginCard {
+    grid-template-columns: 1fr;
+  }
+
+  .loginFormPanel {
+    min-height: 620px;
+  }
+
+  .loginImagePanel {
+    display: none;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .loginPage {
+    min-height: calc(100vh - 69px);
+    place-items: start center;
+    padding: 16px 12px 24px;
+  }
+
+  .loginCard {
+    min-height: 0;
+  }
+
+  .loginFormPanel {
+    min-height: calc(100vh - 101px);
+    padding: 22px 18px 28px;
+  }
+
+  .loginFormContent {
+    padding-top: 20px;
+  }
+
+  .loginFormContent h1 {
+    font-size: clamp(2.15rem, 12vw, 3rem);
+  }
+
+  .loginIntro {
+    margin-bottom: 28px;
+  }
+
+  .signupPrompt {
+    flex-wrap: wrap;
+  }
+}

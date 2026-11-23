@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schedule Your Class - BASE FIT</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./booking.css" />
+    <link rel="stylesheet" href="./cart.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md navbar-dark" aria-label="Main navigation">
+      <div class="container-fluid p-0">
+        <a
+          class="navbar-brand logo"
+          href="./index.html#home"
+          aria-label="BASE FIT home"
+        >
+          <img
+            src="../Photos/c837a6_4ab2db6cb7924a9dad99fc989c8cbd52~mv2.png"
+            alt="BASE FIT"
+            class="brandLogo"
+          />
+        </a>
+        <input
+          class="menuCheck"
+          id="menuToggle"
+          type="checkbox"
+          aria-label="Show navigation"
+          aria-controls="baseFitNavbar"
+        />
+        <label class="navbar-toggler menuToggleLabel" for="menuToggle">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </label>
+        <div class="navMenuContent" id="baseFitNavbar">
+          <ul class="navbar-nav navLinks mb-0">
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./classes.html">Classes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./membership.html">Plans</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gaming.html">Gaming</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./community.html">Community</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html#contact">Contact</a>
+            </li>
+          </ul>
+          <div class="navActions">
+            <a href="./login.html" class="loginLink">
+              <svg
+                class="userIcon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2a5 5 0 105 5 5 5 0 00-5-5zm0 8a3 3 0 113-3 3 3 0 01-3 3zm0 4c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z"
+                />
+              </svg>
+              Log In
+            </a>
+            <a href="#cart" class="cartLink">CART <span class="cartCount">0</span></a>
+            <a href="./membership.html" class="btn btn-primary navButton"
+              >Membership</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="bookingPage">
+      <div class="bookingContainer">
+        <header class="bookingIntro">
+          <h1 class="bookingTitle">Schedule Your Class</h1>
+          <p class="bookingSubtitle">
+            See available dates and times, and book what works for you.
+          </p>
+        </header>
+
+        <section
+          class="bookingLayout"
+          id="scheduleView"
+          aria-label="Choose a class time"
+        >
+          <input
+            class="dateChoice"
+            id="date19"
+            name="classDate"
+            type="radio"
+            value="Thursday, November 19, 2026"
+            form="bookingForm"
+            aria-label="Thursday, November 19, 2026"
+            checked
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date20"
+            name="classDate"
+            type="radio"
+            value="Friday, November 20, 2026"
+            form="bookingForm"
+            aria-label="Friday, November 20, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date21"
+            name="classDate"
+            type="radio"
+            value="Saturday, November 21, 2026"
+            form="bookingForm"
+            aria-label="Saturday, November 21, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date22"
+            name="classDate"
+            type="radio"
+            value="Sunday, November 22, 2026"
+            form="bookingForm"
+            aria-label="Sunday, November 22, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date23"
+            name="classDate"
+            type="radio"
+            value="Monday, November 23, 2026"
+            form="bookingForm"
+            aria-label="Monday, November 23, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date24"
+            name="classDate"
+            type="radio"
+            value="Tuesday, November 24, 2026"
+            form="bookingForm"
+            aria-label="Tuesday, November 24, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date25"
+            name="classDate"
+            type="radio"
+            value="Wednesday, November 25, 2026"
+            form="bookingForm"
+            aria-label="Wednesday, November 25, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date26"
+            name="classDate"
+            type="radio"
+            value="Thursday, November 26, 2026"
+            form="bookingForm"
+            aria-label="Thursday, November 26, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date27"
+            name="classDate"
+            type="radio"
+            value="Friday, November 27, 2026"
+            form="bookingForm"
+            aria-label="Friday, November 27, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date28"
+            name="classDate"
+            type="radio"
+            value="Saturday, November 28, 2026"
+            form="bookingForm"
+            aria-label="Saturday, November 28, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date29"
+            name="classDate"
+            type="radio"
+            value="Sunday, November 29, 2026"
+            form="bookingForm"
+            aria-label="Sunday, November 29, 2026"
+            required
+          />
+          <input
+            class="dateChoice"
+            id="date30"
+            name="classDate"
+            type="radio"
+            value="Monday, November 30, 2026"
+            form="bookingForm"
+            aria-label="Monday, November 30, 2026"
+            required
+          />
+
+          <div class="scheduleArea">
+            <div class="scheduleHeader">
+              <h2>Select a date and time</h2>
+              <p class="timezoneControl">
+                Time zone: <span>Pacific Standard Time (PST)</span>
+              </p>
+            </div>
+
+            <div class="scheduleColumns">
+              <section class="calendarSection" aria-label="Choose a date">
+                <div class="calendarHeader">
+                  <span class="monthButton" aria-hidden="true"><</span>
+                  <h3>November 2026</h3>
+                  <span class="monthButton" aria-hidden="true">></span>
+                </div>
+                <div class="calendarWeekdays" role="row">
+                  <span role="columnheader">Sun</span>
+                  <span role="columnheader">Mon</span>
+                  <span role="columnheader">Tue</span>
+                  <span role="columnheader">Wed</span>
+                  <span role="columnheader">Thu</span>
+                  <span role="columnheader">Fri</span>
+                  <span role="columnheader">Sat</span>
+                </div>
+                <div class="calendarDays" role="grid" aria-label="November 2026">
+                  <span class="calendarDay calendarPast">1</span>
+                  <span class="calendarDay calendarPast">2</span>
+                  <span class="calendarDay calendarPast">3</span>
+                  <span class="calendarDay calendarPast">4</span>
+                  <span class="calendarDay calendarPast">5</span>
+                  <span class="calendarDay calendarPast">6</span>
+                  <span class="calendarDay calendarPast">7</span>
+                  <span class="calendarDay calendarPast">8</span>
+                  <span class="calendarDay calendarPast">9</span>
+                  <span class="calendarDay calendarPast">10</span>
+                  <span class="calendarDay calendarPast">11</span>
+                  <span class="calendarDay calendarPast">12</span>
+                  <span class="calendarDay calendarPast">13</span>
+                  <span class="calendarDay calendarPast">14</span>
+                  <span class="calendarDay calendarPast">15</span>
+                  <span class="calendarDay calendarPast">16</span>
+                  <span class="calendarDay calendarPast">17</span>
+                  <span class="calendarDay calendarPast">18</span>
+                  <label class="calendarDay dateFor19" for="date19">19</label>
+                  <label class="calendarDay dateFor20" for="date20">20</label>
+                  <label class="calendarDay dateFor21" for="date21">21</label>
+                  <label class="calendarDay dateFor22" for="date22">22</label>
+                  <label class="calendarDay dateFor23" for="date23">23</label>
+                  <label class="calendarDay dateFor24" for="date24">24</label>
+                  <label class="calendarDay dateFor25" for="date25">25</label>
+                  <label class="calendarDay dateFor26" for="date26">26</label>
+                  <label class="calendarDay dateFor27" for="date27">27</label>
+                  <label class="calendarDay dateFor28" for="date28">28</label>
+                  <label class="calendarDay dateFor29" for="date29">29</label>
+                  <label class="calendarDay dateFor30" for="date30">30</label>
+                </div>
+              </section>
+
+              <section
+                class="availabilitySection"
+                aria-label="Available class times"
+              >
+                <div class="availabilityPanel availability19" id="availability19">
+                  <h3>Availability for Thursday, November 19</h3>
+                  <p class="bookingStatus">No availability</p>
+                  <label class="availabilityButton" for="date20">
+                    Check Next Availability
+                  </label>
+                </div>
+                <div class="availabilityPanel availability20" id="availability20">
+                  <h3>Availability for Friday, November 20</h3>
+                  <div class="timeChoices">
+                    <input
+                      class="timeChoice"
+                      id="time20a"
+                      name="classTime"
+                      type="radio"
+                      value="5:00 PM PST"
+                      form="bookingForm"
+                      required
+                    />
+                    <label class="timeSlot" for="time20a">5:00 PM</label>
+                    <input
+                      class="timeChoice"
+                      id="time20b"
+                      name="classTime"
+                      type="radio"
+                      value="6:00 PM PST"
+                      form="bookingForm"
+                      required
+                    />
+                    <label class="timeSlot" for="time20b">6:00 PM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability21" id="availability21">
+                  <h3>Availability for Saturday, November 21</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time21a" name="classTime" type="radio" value="9:00 AM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time21a">9:00 AM</label>
+                    <input class="timeChoice" id="time21b" name="classTime" type="radio" value="10:30 AM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time21b">10:30 AM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability22" id="availability22">
+                  <h3>Availability for Sunday, November 22</h3>
+                  <p class="bookingStatus">No availability</p>
+                  <label class="availabilityButton" for="date23">
+                    Check Next Availability
+                  </label>
+                </div>
+                <div class="availabilityPanel availability23" id="availability23">
+                  <h3>Availability for Monday, November 23</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time23a" name="classTime" type="radio" value="5:30 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time23a">5:30 PM</label>
+                    <input class="timeChoice" id="time23b" name="classTime" type="radio" value="6:30 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time23b">6:30 PM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability24" id="availability24">
+                  <h3>Availability for Tuesday, November 24</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time24a" name="classTime" type="radio" value="6:00 AM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time24a">6:00 AM</label>
+                    <input class="timeChoice" id="time24b" name="classTime" type="radio" value="5:30 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time24b">5:30 PM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability25" id="availability25">
+                  <h3>Availability for Wednesday, November 25</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time25a" name="classTime" type="radio" value="6:00 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time25a">6:00 PM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability26" id="availability26">
+                  <h3>Availability for Thursday, November 26</h3>
+                  <p class="bookingStatus">No availability</p>
+                  <label class="availabilityButton" for="date27">
+                    Check Next Availability
+                  </label>
+                </div>
+                <div class="availabilityPanel availability27" id="availability27">
+                  <h3>Availability for Friday, November 27</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time27a" name="classTime" type="radio" value="5:00 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time27a">5:00 PM</label>
+                    <input class="timeChoice" id="time27b" name="classTime" type="radio" value="6:00 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time27b">6:00 PM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability28" id="availability28">
+                  <h3>Availability for Saturday, November 28</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time28a" name="classTime" type="radio" value="9:00 AM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time28a">9:00 AM</label>
+                    <input class="timeChoice" id="time28b" name="classTime" type="radio" value="10:30 AM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time28b">10:30 AM</label>
+                  </div>
+                </div>
+                <div class="availabilityPanel availability29" id="availability29">
+                  <h3>Availability for Sunday, November 29</h3>
+                  <p class="bookingStatus">No availability</p>
+                  <label class="availabilityButton" for="date30">
+                    Check Next Availability
+                  </label>
+                </div>
+                <div class="availabilityPanel availability30" id="availability30">
+                  <h3>Availability for Monday, November 30</h3>
+                  <div class="timeChoices">
+                    <input class="timeChoice" id="time30a" name="classTime" type="radio" value="5:30 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time30a">5:30 PM</label>
+                    <input class="timeChoice" id="time30b" name="classTime" type="radio" value="6:30 PM PST" form="bookingForm" required />
+                    <label class="timeSlot" for="time30b">6:30 PM</label>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <aside class="servicePanel" aria-labelledby="serviceHeading">
+            <h2 id="serviceHeading">Service details</h2>
+            <p class="serviceName">Base Endurance</p>
+            <details class="serviceDetails">
+              <summary class="detailsToggle">
+                <span>More details</span>
+                <span class="detailsArrow" aria-hidden="true">⌄</span>
+              </summary>
+              <p>
+                Build stamina and improve your conditioning in a full-body workout.
+              </p>
+              <p class="serviceDuration">Duration: 45 minutes</p>
+              <p class="servicePrice">$35 per class</p>
+            </details>
+            <p class="demoNote">
+              Sample availability for November 2026. A request is not a confirmed
+              reservation.
+            </p>
+            <span class="bookingNextDisabled" aria-disabled="true">Next</span>
+            <a class="bookingNext bookingNextLink" href="#bookingDetails">Next</a>
+          </aside>
+        </section>
+
+        <section
+          class="customerStep"
+          id="bookingDetails"
+          aria-labelledby="customerHeading"
+        >
+          <h2 id="customerHeading">Your details</h2>
+          <p class="bookingSummary">
+            Submit a request for the date and time you selected above. The studio
+            will confirm availability by email.
+          </p>
+          <form
+            class="customerForm"
+            id="bookingForm"
+            action="mailto:info@mysite.com?subject=BASE%20FIT%20class%20request"
+            method="post"
+            enctype="text/plain"
+          >
+            <input type="hidden" name="class" value="Base Endurance" />
+            <div class="customerFields">
+              <div class="customerField">
+                <label for="customerName">Full name</label>
+                <input
+                  id="customerName"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="customerField">
+                <label for="customerEmail">Email address</label>
+                <input
+                  id="customerEmail"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+            </div>
+            <div class="customerActions">
+              <a class="backButton" href="#scheduleView">Back to schedule</a>
+              <button class="bookingNext" type="submit">Send booking request</button>
+            </div>
+          </form>
+          <p class="bookingDisclosure">
+            Your email app will open to send the request. Your class is not booked
+            until the studio confirms it.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="siteFooter">
+      <div class="footerTop">
+        <div class="footerBrand">
+          <h2 class="footerLogo">BASE <span>FIT</span></h2>
+          <a href="./booking.html" class="btn whitePillButton"
+            >Book a Trial Class Now</a
+          >
+        </div>
+        <div class="footerColumn">
+          <h3>VISIT US</h3>
+          <p>500 Terry Francine Street<br />San Francisco,<br />CA 94158</p>
+        </div>
+        <div class="footerColumn">
+          <h3>CONTACT</h3>
+          <p>Email: info@mysite.com</p>
+          <p>Tel: 123-456-7890</p>
+          <p>Fax: 123-456-7890</p>
+          <div class="socialIcons">
+            <a href="#;" class="socialIcon" aria-label="Instagram">📷</a>
+            <a href="#;" class="socialIcon" aria-label="Website">🌐</a>
+            <a href="#;" class="socialIcon" aria-label="Facebook">facebook</a>
+          </div>
+        </div>
+        <div class="footerColumn">
+          <h3>EXPLORE</h3>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./classes.html">Classes</a></li>
+            <li><a href="./membership.html">Plans</a></li>
+            <li><a href="./index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footerBottom">
+        <div class="legalLinks">
+          <a href="#;">Privacy Policy</a>
+          <span class="divider">|</span>
+          <a href="#;">Refund Policy</a>
+          <span class="divider">|</span>
+          <a href="#;">Terms & Conditions</a>
+          <span class="divider">|</span>
+          <a href="#;">Accessibility Statement</a>
+        </div>
+        <div class="copyright">
+          © 2035 by Base Fit Studio. Powered and Secured on Wix
+        </div>
+      </div>
+    </footer>
+
+    <div id="cart" class="cartModal">
+      <a href="#" class="cartBackdrop" aria-label="Close cart"></a>
+      <aside class="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <header class="cartHeader">
+          <h2 id="cartTitle">Cart <span class="cartItemCount">(0 items)</span></h2>
+          <a href="#" class="cartClose" aria-label="Close cart">X</a>
+        </header>
+        <p class="cartEmptyMessage">Your cart is empty.</p>
+      </aside>
+    </div>
+  </body>
+</html>

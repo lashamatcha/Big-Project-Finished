@@ -1,0 +1,542 @@
+.communityBody {
+  overflow-x: hidden;
+  background: rgb(7, 8, 25);
+  color: rgb(255, 255, 255);
+}
+
+.communityNav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 14px clamp(18px, 4vw, 56px);
+  background: rgb(25, 21, 38);
+}
+
+.communityMenuToggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+.communityMenuToggleLabel {
+  display: none;
+}
+
+.communityPage {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.communityHero {
+  min-height: 660px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 48px;
+  padding: 72px clamp(24px, 8vw, 120px);
+  overflow: hidden;
+  background: linear-gradient(125deg, rgb(7, 8, 25) 0%, rgb(23, 19, 45) 52%, rgb(42, 23, 83) 100%);
+}
+
+.communityHeroCopy {
+  max-width: 650px;
+  animation: communityRise 800ms cubic-bezier(.2,.8,.2,1) both;
+}
+
+.communityEyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.communityEyebrow span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgb(241, 90, 49);
+}
+
+.communityHero h1 {
+  margin: 0;
+  font-size: clamp(48px, 7vw, 92px);
+  font-weight: 900;
+  line-height: .96;
+  letter-spacing: -4px;
+}
+
+.communityHero h1 strong {
+  color: rgb(169, 145, 255);
+}
+
+.communityIntro {
+  max-width: 480px;
+  margin: 24px 0;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.communityActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.communityButton {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  border-radius: 28px;
+  background: rgb(128, 83, 255);
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.communityButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(128, 83, 255, .4);
+  color: rgb(255, 255, 255);
+}
+
+.communityLink {
+  color: rgb(255, 255, 255);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.communityLink span {
+  margin-left: 5px;
+}
+
+.communityNotes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  margin-top: 40px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,.25);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.communityVisual {
+  position: relative;
+  min-height: 470px;
+  animation: communityFloat 6s ease-in-out infinite;
+}
+
+.communitySun {
+  position: absolute;
+  top: 4%;
+  right: 4%;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgb(128, 83, 255);
+  box-shadow: 0 22px 60px rgba(128, 83, 255, .35);
+}
+
+.communityVisualCard {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(340px, 88%);
+  min-height: 390px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px;
+  border: 8px solid rgba(255,255,255,.55);
+  border-radius: 30px;
+  background: linear-gradient(150deg, rgb(128, 83, 255), rgb(90, 53, 186) 58%, rgb(241, 90, 49));
+  box-shadow: 0 24px 55px rgba(54, 35, 91, .24);
+  color: rgb(255, 255, 255);
+  transform: translate(-50%, -50%) rotate(-5deg);
+}
+
+.communityVisualCard span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.communityVisualCard strong {
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 900;
+  line-height: .9;
+}
+
+.communitySticker {
+  position: absolute;
+  right: 0;
+  bottom: 8%;
+  display: grid;
+  width: 112px;
+  height: 112px;
+  place-content: center;
+  border: 4px solid rgb(7, 8, 25);
+  border-radius: 50%;
+  background: rgb(241, 90, 49);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 900;
+  line-height: 1.1;
+  transform: rotate(10deg);
+}
+
+.communitySpark {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  color: rgb(241, 90, 49);
+  font-size: 72px;
+  font-weight: 900;
+  animation: communitySpin 12s linear infinite;
+}
+
+.communityPrograms {
+  padding: 100px clamp(24px, 8vw, 120px);
+}
+
+.communitySectionHeading {
+  max-width: 720px;
+  margin: 0 auto 42px;
+  text-align: center;
+}
+
+.communitySectionHeading .communityEyebrow {
+  justify-content: center;
+}
+
+.communitySectionHeading h2,
+.communityCta h2 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -2px;
+}
+
+.communitySectionHeading h2 strong {
+  color: rgb(169, 145, 255);
+}
+
+.communitySectionHeading > p:last-child {
+  margin: 18px 0 0;
+  color: rgb(200, 196, 214);
+  font-size: 17px;
+}
+
+.programGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.programCard {
+  min-height: 310px;
+  padding: 26px;
+  border-radius: 24px;
+  color: rgb(255, 255, 255);
+  animation: communityRise 700ms cubic-bezier(.2,.8,.2,1) both;
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.programCard:nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.programCard:nth-child(3) {
+  animation-delay: 240ms;
+}
+
+.programCard:hover {
+  transform: translateY(-8px) rotate(1deg);
+  box-shadow: 0 18px 32px rgba(128, 83, 255, .2);
+}
+
+.programStrength {
+  background: linear-gradient(145deg, rgb(36, 27, 66), rgb(23, 21, 40));
+  border: 1px solid rgba(128,83,255,.38);
+}
+
+.programMove {
+  background: linear-gradient(145deg, rgb(58, 28, 53), rgb(33, 21, 43));
+  border: 1px solid rgba(241,90,49,.42);
+}
+
+.programReset {
+  background: linear-gradient(145deg, rgb(32, 32, 71), rgb(21, 22, 44));
+  border: 1px solid rgba(169,145,255,.38);
+}
+
+.programNumber {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+}
+
+.programMark {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin: 20px 0;
+  border-radius: 50%;
+  background: rgb(128, 83, 255);
+  color: rgb(255, 255, 255);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.programCard h3 {
+  margin: 0 0 10px;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.programCard p {
+  min-height: 48px;
+  margin: 0 0 18px;
+  color: rgb(200, 196, 214);
+  line-height: 1.5;
+}
+
+.programCard a {
+  color: rgb(255, 255, 255);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.programCard a span {
+  margin-left: 5px;
+}
+
+.communityCta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 0 clamp(24px, 8vw, 120px) 100px;
+  padding: clamp(32px, 6vw, 72px);
+  overflow: hidden;
+  border-radius: 30px;
+  background: linear-gradient(115deg, rgb(23, 19, 45), rgb(52, 32, 102) 58%, rgb(128, 83, 255));
+  color: rgb(255, 255, 255);
+}
+
+.communityCta .communityEyebrow span {
+  background: rgb(241, 90, 49);
+}
+
+.communityCta h2 strong {
+  color: rgb(196, 178, 255);
+}
+
+.communityCta > div:first-child > p:not(.communityEyebrow) {
+  margin: 18px 0 24px;
+  font-size: 17px;
+}
+
+.communityCta .communityButton {
+  background: rgb(128, 83, 255);
+  color: rgb(255, 255, 255);
+}
+
+.ctaBadge {
+  flex: 0 0 auto;
+  display: grid;
+  width: 150px;
+  height: 150px;
+  place-content: center;
+  border: 5px solid rgba(255,255,255,.8);
+  border-radius: 50%;
+  background: rgb(241, 90, 49);
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-size: 22px;
+  font-weight: 900;
+  line-height: 1;
+  transform: rotate(8deg);
+  animation: communityFloat 4s ease-in-out infinite;
+}
+
+@keyframes communityRise {
+  from { opacity: 0; translate: 0 22px; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes communityFloat {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -9px; }
+}
+
+@keyframes communitySpin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 900px) {
+  .communityHero {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .communityVisual {
+    width: min(480px, 100%);
+    min-height: 430px;
+    margin: 0 auto;
+  }
+
+  .programGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .programCard {
+    min-height: 0;
+  }
+
+  .programCard p {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .communityNav .container-fluid {
+    position: relative;
+  }
+
+  .communityMenuToggleLabel {
+    display: grid;
+    width: 44px;
+    height: 40px;
+    place-items: center;
+    margin-left: auto;
+    border: 1px solid rgba(255,255,255,.35);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  #communityNavbar {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    z-index: 20;
+    display: none !important;
+    padding: 18px 20px 22px;
+    background: rgb(25, 21, 38);
+    border-top: 1px solid rgba(255,255,255,.12);
+  }
+
+  .communityMenuToggle:checked ~ #communityNavbar {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #communityNavbar .navLinks {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #communityNavbar .navActions {
+    margin: 18px 0 0;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .communityBody > .floatingButton {
+    display: none;
+  }
+
+  .communityHero {
+    padding: 54px 22px 70px;
+  }
+
+  .communityHero h1 {
+    font-size: clamp(46px, 13vw, 68px);
+    letter-spacing: -2px;
+  }
+
+  .communityIntro {
+    font-size: 17px;
+  }
+
+  .communityNotes {
+    gap: 10px 14px;
+  }
+
+  .communityVisual {
+    min-height: 360px;
+  }
+
+  .communitySun {
+    width: 230px;
+    height: 230px;
+  }
+
+  .communityVisualCard {
+    min-height: 320px;
+    padding: 22px;
+  }
+
+  .communityVisualCard strong {
+    font-size: 52px;
+  }
+
+  .communitySticker {
+    width: 92px;
+    height: 92px;
+    font-size: 12px;
+  }
+
+  .communityPrograms {
+    padding: 72px 22px;
+  }
+
+  .communityCta {
+    align-items: flex-start;
+    margin: 0 18px 70px;
+    padding: 32px 24px;
+    border-radius: 24px;
+  }
+
+  .communityCta h2 {
+    font-size: 38px;
+  }
+
+  .ctaBadge {
+    position: absolute;
+    right: -14px;
+    bottom: -16px;
+    width: 92px;
+    height: 92px;
+    font-size: 14px;
+    border-width: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

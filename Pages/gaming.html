@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming - BASE FIT</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./cart.css" />
+    <link rel="stylesheet" href="./gaming.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md navbar-dark" aria-label="Main navigation">
+      <div class="container-fluid p-0">
+        <a class="navbar-brand logo" href="./index.html#home" aria-label="BASE FIT home">
+          <img src="../Photos/c837a6_4ab2db6cb7924a9dad99fc989c8cbd52~mv2.png" alt="BASE FIT" class="brandLogo" />
+        </a>
+        <input class="gamingMenuToggle" id="gamingMenuToggle" type="checkbox" aria-label="Toggle navigation" aria-controls="baseFitNavbar" />
+        <label class="navbar-toggler gamingMenuToggleLabel" for="gamingMenuToggle" aria-hidden="true">
+          <span class="navbar-toggler-icon"></span>
+        </label>
+        <div class="collapse navbar-collapse" id="baseFitNavbar">
+          <ul class="navbar-nav navLinks mb-0">
+            <li class="nav-item"><a class="nav-link" href="./index.html#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="./classes.html">Classes</a></li>
+            <li class="nav-item"><a class="nav-link" href="./membership.html">Plans</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="./gaming.html">Gaming</a></li>
+            <li class="nav-item"><a class="nav-link" href="./community.html">Community</a></li>
+            <li class="nav-item"><a class="nav-link" href="./index.html#contact">Contact</a></li>
+          </ul>
+          <div class="navActions">
+            <a href="./login.html" class="loginLink">
+              <svg class="userIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a5 5 0 105 5 5 5 0 00-5-5zm0 8a3 3 0 113-3 3 3 0 01-3 3zm0 4c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z" /></svg>
+              Log In
+            </a>
+            <a href="#cart" class="cartLink">CART <span class="cartCount">0</span></a>
+            <a href="./membership.html" class="btn btn-primary navButton">Membership</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="gamingPage">
+      <section class="gamingHero" aria-label="Cyber Kid Infinite">
+        <div class="heroCopy">
+          <p>Power up your game</p>
+          <h1>CYBER KID<br />INFINITE</h1>
+          <strong>Now Available on PC & Console</strong>
+          <a href="#trending">Buy Now</a>
+        </div>
+        <div class="heroCharacter">
+          <img src="../Photos/Cyber copy.avif" alt="Cyber Kid" />
+        </div>
+      </section>
+
+      <section class="gamingSection sellers" id="bestsellers">
+        <div class="gamingHeading">
+          <h2>BEST SELLERS</h2>
+          <a href="#gear">View All</a>
+        </div>
+        <div class="gamingGrid">
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gamingImage"><img src="../Photos/Xbox.avif" alt="Playbox XZ Gold Edition" /></div>
+            <h3>Playbox XZ Gold Edition</h3>
+            <p>$1,000.00</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <div class="gamingImage"><img src="../Photos/Echo headset.avif" alt="Echo Headset" /></div>
+            <h3>Echo Headset</h3>
+            <p>$39.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gamingImage"><img src="../Photos/Mach Gaming Chair.jpg" alt="Mach Gaming Chair" /></div>
+            <h3>Mach Gaming Chair</h3>
+            <p><del>$129.99</del> $116.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <div class="gamingImage"><img src="../Photos/Mouse.avif" alt="X-2 Wireless Mouse" /></div>
+            <h3>X-2 Wireless Mouse</h3>
+            <p>$24.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="categorySection" id="categories">
+        <h2>SHOP BY CATEGORY</h2>
+        <div class="categoryGrid">
+          <article class="categoryCard">
+            <img src="../Photos/Other xbox.avif" alt="Consoles" />
+            <h3>Consoles</h3>
+          </article>
+          <article class="categoryCard">
+            <img src="../Photos/Gaming assets.avif" alt="Gaming accessories" />
+            <h3>Accessories</h3>
+          </article>
+          <article class="categoryCard">
+            <img src="../Photos/Controler.avif" alt="Controllers" />
+            <h3>Controllers</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="dealSection">
+        <div class="dealCard">
+          <p>THIS WEEK'S DEALS</p>
+          <h2>10%</h2>
+          <strong>off all games</strong>
+          <a href="#trending">Shop Now</a>
+        </div>
+        <div class="dealGames">
+          <div class="dealCover deadCover"><img src="../Photos/Dead at Last.avif" alt="Dead at Last" /></div>
+          <div class="dealCover kiraCover"><img src="../Photos/Kira.avif" alt="Kira and the Fading Islands" /></div>
+          <div class="dealCover chronoCover"><img src="../Photos/Chronosplit.avif" alt="Chronosplit" /></div>
+        </div>
+      </section>
+
+      <section class="gamingSection gear" id="gear">
+        <div class="gamingHeading">
+          <h2>UPGRADE YOUR GEAR</h2>
+          <a href="#bestsellers">View All</a>
+        </div>
+        <div class="gamingGrid">
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gamingImage"><img src="../Photos/L503 Headset.jpg" alt="L503 Headset" /></div>
+            <h3>L503 Headset</h3>
+            <p><del>$29.99</del> $26.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <div class="gamingImage"><img src="../Photos/Echo headset.avif" alt="Echo Headset" /></div>
+            <h3>Echo Headset</h3>
+            <p>$39.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <div class="gamingImage"><img src="../Photos/Impact Gaming Chair.jpg" alt="Impact Gaming Chair" /></div>
+            <h3>Impact Gaming Chair</h3>
+            <p>$159.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gamingImage"><img src="../Photos/Mach Gaming Chair.jpg" alt="Mach Gaming Chair" /></div>
+            <h3>Mach Gaming Chair</h3>
+            <p><del>$129.99</del> $116.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="saveSection">
+        <div class="saveBackdrop" aria-hidden="true">
+          <img src="../Photos/Another background.avif" alt="" />
+        </div>
+        <div class="saveContent">
+          <h2>SPEND & SAVE</h2>
+          <p>Save 20% when you spend more than $125</p>
+          <a href="#bestsellers">Shop Now</a>
+        </div>
+      </section>
+
+      <section class="gamingSection trending" id="trending">
+        <div class="gamingHeading">
+          <h2>TRENDING GAMES</h2>
+          <a href="#trending">View All</a>
+        </div>
+        <div class="gamingGrid gameGrid">
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gameCover"><img src="../Photos/Dead at Last.avif" alt="Dead at Last" /></div>
+            <h3>Dead at Last</h3>
+            <p><del>$39.99</del> $35.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gameCover"><img src="../Photos/Kira.avif" alt="Kira and the Fading Islands" /></div>
+            <h3>Kira and the Fading Islands</h3>
+            <p><del>$39.99</del> $35.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <div class="gameCover"><img src="../Photos/Chronosplit.avif" alt="Chronosplit" /></div>
+            <h3>Chronosplit</h3>
+            <p>$39.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+          <article class="gamingProduct">
+            <span class="saleTag">SALE</span>
+            <div class="gameCover"><img src="../Photos/Cyber copy.avif" alt="Cyber Kid Infinite" /></div>
+            <h3>Cyber Kid Infinite</h3>
+            <p><del>$39.99</del> $35.99</p>
+            <a class="addCart" href="#cart">Add to Cart</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletterSection">
+        <h2>NEWSLETTER</h2>
+        <p>Sign up to receive updates on new<br />products and special offers</p>
+        <form class="newsletterForm">
+          <label for="gamingEmail">Email *</label>
+          <input id="gamingEmail" type="email" required />
+          <label class="subscribeCheck"><input type="checkbox" checked />Yes, subscribe me to your newsletter.</label>
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+      <div class="gamingCovers" aria-label="Featured game covers">
+        <img src="../Photos/Dead at Last.avif" alt="Dead at Last" />
+        <img src="../Photos/Kira.avif" alt="Kira and the Fading Islands" />
+        <img src="../Photos/Chronosplit.avif" alt="Chronosplit" />
+        <img src="../Photos/Cyber copy.avif" alt="Cyber Kid Infinite" />
+      </div>
+    </main>
+
+    <footer class="siteFooter" id="footer">
+      <div class="footerTop">
+        <div class="footerBrand">
+          <h2 class="footerLogo">BASE <span>FIT</span></h2>
+          <a href="./booking.html" class="btn whitePillButton">Book a Trial Class Now</a>
+        </div>
+        <div class="footerColumn">
+          <h3>VISIT US</h3>
+          <p>500 Terry Francine Street<br />San Francisco,<br />CA 94158</p>
+        </div>
+        <div class="footerColumn">
+          <h3>CONTACT</h3>
+          <p>Email: info@mysite.com</p>
+          <p>Tel: 123-456-7890</p>
+          <p>Fax: 123-456-7890</p>
+        </div>
+        <div class="footerColumn">
+          <h3>EXPLORE</h3>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./classes.html">Classes</a></li>
+            <li><a href="./membership.html">Plans</a></li>
+            <li><a href="./gaming.html">Gaming</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footerBottom">
+        <div class="legalLinks"><a href="#">Privacy Policy</a><span>|</span><a href="#">Refund Policy</a><span>|</span><a href="#">Terms & Conditions</a></div>
+        <div class="copyright">© 2035 by Base Fit Studio. Powered and Secured on Wix</div>
+      </div>
+    </footer>
+
+    <a href="#footer" class="floatingButton">Chat</a>
+    <div id="cart" class="cartModal">
+      <a href="#" class="cartBackdrop" aria-label="Close cart"></a>
+      <aside class="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <header class="cartHeader"><h2 id="cartTitle">Cart <span class="cartItemCount">(0 items)</span></h2><a href="#" class="cartClose" aria-label="Close cart">X</a></header>
+        <p class="cartEmptyMessage">Your cart is empty.</p>
+      </aside>
+    </div>
+  </body>
+</html>

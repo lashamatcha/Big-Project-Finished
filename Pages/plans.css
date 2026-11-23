@@ -1,0 +1,430 @@
+body {
+  background-color: rgb(24, 24, 24);
+  scroll-behavior: smooth;
+}
+
+.membershipPage {
+  width: min(100%, 1600px);
+  margin: 0 auto;
+  padding: clamp(56px, 12.5vw, 235px) 24px clamp(64px, 8vw, 120px);
+}
+
+.membershipTitle {
+  margin-bottom: clamp(28px, 3.8vw, 72px);
+  text-align: center;
+  font-size: clamp(2.5rem, 4.1vw, 4.75rem);
+  line-height: 1.1;
+}
+
+.membershipGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.15vw, 40px);
+  width: min(100%, 1400px);
+  margin: 0 auto;
+}
+
+.membershipCard {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: clamp(238px, 27vw, 520px);
+  flex-direction: column;
+  border: 1px solid rgb(67, 67, 67);
+  background-color: rgb(24, 24, 24);
+  color: rgb(255, 255, 255);
+}
+
+.featuredMembershipCard .planSummary {
+  background-color: rgb(43, 43, 43);
+}
+
+.planSummary {
+  display: flex;
+  min-height: clamp(150px, 27vw, 520px);
+  flex-direction: column;
+  padding: clamp(16px, 2vw, 38px);
+}
+
+.planSummary h2 {
+  margin: 0 0 clamp(3px, 0.4vw, 8px);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.75rem, 1.25vw, 1.45rem);
+  font-weight: 700;
+}
+
+.planPrice {
+  position: relative;
+  margin: 0;
+  font-family: "Arial Black", Impact, sans-serif;
+  font-size: clamp(2rem, 4.6vw, 5.4rem);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.planPrice span {
+  position: relative;
+  top: -0.75em;
+  margin-right: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.65rem, 0.85vw, 1rem);
+}
+
+.planPeriod,
+.planDescription,
+.planDuration {
+  margin: clamp(5px, 0.6vw, 12px) 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.65rem, 1vw, 1.125rem);
+  line-height: 1.35;
+}
+
+.planDescription {
+  margin-top: clamp(6px, 0.8vw, 16px);
+}
+
+.planButton {
+  display: block;
+  width: 82%;
+  margin: auto auto 0;
+  padding: clamp(8px, 0.9vw, 16px) 10px;
+  border-radius: 2px;
+  background-color: rgb(177, 182, 255);
+  color: rgb(35, 35, 35);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.68rem, 0.9vw, 1rem);
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+
+.planButton:hover,
+.planButton:focus-visible {
+  background-color: rgb(196, 199, 255);
+  color: rgb(20, 20, 20);
+}
+
+.planBadge {
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  z-index: 1;
+  padding: clamp(3px, 0.4vw, 8px) clamp(7px, 0.8vw, 15px);
+  transform: translateX(-50%);
+  background-color: rgb(241, 90, 49);
+  color: rgb(24, 24, 24);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.58rem, 0.8vw, 0.95rem);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.planFeatures {
+  flex: 1;
+  margin: 0;
+  padding: clamp(8px, 1vw, 20px) clamp(13px, 1.4vw, 26px);
+  border-top: 1px solid rgb(67, 67, 67);
+  list-style: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(0.65rem, 0.9vw, 1rem);
+}
+
+.planFeatures li {
+  display: flex;
+  align-items: center;
+  gap: clamp(6px, 0.6vw, 12px);
+  min-height: clamp(17px, 1.4vw, 26px);
+  border-bottom: 1px solid rgb(67, 67, 67);
+}
+
+.planFeatures li:last-child {
+  border-bottom: 0;
+}
+
+.planFeatures li::before {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border: 1px solid rgb(241, 90, 49);
+  border-radius: 50%;
+}
+
+.membershipFooter {
+  padding: 0 clamp(32px, 3vw, 60px) 24px;
+  background-color: rgb(24, 24, 24);
+}
+
+.membershipFooter .footerTop {
+  display: grid;
+  grid-template-columns: 2.2fr repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 2vw, 40px);
+  padding-bottom: clamp(20px, 2vw, 40px);
+  border-bottom: 0;
+}
+
+.membershipFooter .footerColumn {
+  padding-left: clamp(12px, 1.4vw, 26px);
+  border-left: 1px solid rgb(86, 86, 86);
+}
+
+.membershipFooter .footerLogo {
+  font-size: clamp(3rem, 7.5vw, 4.5rem);
+}
+
+.membershipFooter .footerColumn h3 {
+  font-size: clamp(1rem, 1.2vw, 1.4rem);
+}
+
+.membershipFooter .footerColumn p,
+.membershipFooter .footerColumn ul li a {
+  font-size: clamp(0.85rem, 0.95vw, 1.1rem);
+}
+
+.membershipFooter .footerBottom {
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding-top: 16px;
+}
+
+.membershipFooter .legalLinks {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 850px) {
+  .membershipPage {
+    padding: 72px 20px 68px;
+  }
+
+  .membershipGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .featuredMembershipCard {
+    grid-column: 1 / -1;
+    width: min(100%, 352px);
+    justify-self: center;
+  }
+
+  .membershipFooter .footerTop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .membershipFooter .footerBrand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1200px) {
+  .membershipPage {
+    padding-top: clamp(150px, 12.5vw, 235px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .membershipPage {
+    padding: 48px 16px 52px;
+  }
+
+  .membershipTitle {
+    margin-bottom: 26px;
+    font-size: clamp(1.9rem, 8vw, 2.3rem);
+  }
+
+  .membershipGrid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 360px;
+    gap: 20px;
+  }
+
+  .featuredMembershipCard {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .membershipFooter {
+    padding: 0 20px 20px;
+  }
+
+  .membershipFooter .footerTop {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .membershipFooter .footerBrand {
+    grid-column: auto;
+  }
+
+  .membershipFooter .footerColumn {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .membershipFooter .footerBottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .membershipFooter .legalLinks {
+    justify-content: center;
+    font-size: 0.7rem;
+  }
+
+  .membershipFooter .copyright {
+    text-align: center;
+  }
+}
+
+.membershipCard {
+  animation: rise-in 0.65s ease-out;
+  animation-fill-mode: backwards;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.membershipCard:nth-child(2) {
+  animation-delay: 0.12s;
+}
+.membershipCard:nth-child(3) {
+  animation-delay: 0.24s;
+}
+.membershipCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.3);
+}
+.planButton {
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease;
+}
+
+@media (max-width: 360px) {
+  .membershipPage {
+    padding: 36px 12px 40px;
+  }
+
+  .membershipTitle {
+    font-size: clamp(1.5rem, 8vw, 1.8rem);
+    overflow-wrap: anywhere;
+  }
+
+  .membershipFooter {
+    padding: 0 12px 16px;
+  }
+
+  .membershipFooter .footerLogo {
+    font-size: clamp(1.8rem, 12vw, 2.4rem);
+  }
+}
+
+@keyframes plan-price-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.78);
+  }
+  75% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes plan-badge-pop {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) scale(0.78);
+  }
+  75% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1.06);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+}
+@keyframes plan-feature-in {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@keyframes scroll-reveal {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.membershipTitle {
+  animation: plan-price-pop 0.75s ease-out both;
+}
+.planSummary h2 {
+  animation: plan-feature-in 0.45s 0.08s ease-out both;
+}
+.planPeriod,
+.planDescription,
+.planDuration {
+  animation: plan-feature-in 0.5s 0.16s ease-out both;
+}
+.planPrice {
+  transform-origin: left center;
+  animation: plan-price-pop 0.7s 0.22s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.planBadge {
+  animation: plan-badge-pop 0.55s 0.3s ease-out both;
+}
+.planFeatures li {
+  animation: plan-feature-in 0.4s ease-out both;
+}
+.planFeatures li:nth-child(2) {
+  animation-delay: 0.06s;
+}
+.planFeatures li:nth-child(3) {
+  animation-delay: 0.12s;
+}
+.planFeatures li:nth-child(4) {
+  animation-delay: 0.18s;
+}
+.planFeatures li:nth-child(5) {
+  animation-delay: 0.24s;
+}
+.planFeatures li:nth-child(6) {
+  animation-delay: 0.3s;
+}
+.planButton:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 8px 22px rgba(177, 182, 255, 0.28);
+}
+
+@supports (animation-timeline: view()) {
+  .membershipCard {
+    animation: scroll-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root * {
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}

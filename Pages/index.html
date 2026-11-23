@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BASE FIT - Functional Fitness Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cart.css" />
+  </head>
+  <body>
+    <a href="./booking.html" class="floatingButton"
+      >Book a Trial Class Now</a
+    >
+    <nav class="navbar navbar-expand-md navbar-dark" aria-label="Main navigation">
+      <div class="container-fluid p-0">
+        <a class="navbar-brand logo" href="./index.html#home" aria-label="BASE FIT home">
+          <img
+            src="../Photos/c837a6_4ab2db6cb7924a9dad99fc989c8cbd52~mv2.png"
+            alt="BASE FIT"
+            class="brandLogo"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#baseFitNavbar"
+          aria-controls="baseFitNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="baseFitNavbar">
+          <ul class="navbar-nav navLinks mb-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./classes.html">Classes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gaming.html">Gaming</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./community.html">Community</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./membership.html">Plans</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+          <div class="navActions">
+            <a href="./login.html" class="loginLink">
+              <svg class="userIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2a5 5 0 105 5 5 5 0 00-5-5zm0 8a3 3 0 113-3 3 3 0 01-3 3zm0 4c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z"
+                />
+              </svg>
+              Log In
+            </a>
+            <a href="#cart" class="cartLink">CART <span class="cartCount">0</span></a>
+            <a href="./membership.html" class="btn btn-primary navButton"
+              >Membership</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section id="home" class="heroSection">
+      <div class="heroOverlay"></div>
+      <div class="heroContent">
+        <p class="subtitle">Base Fit - Functional Fitness Studio</p>
+        <h1 class="heroTitle">
+          WHERE FITNESS<br />BECOMES YOUR<br />LIFESTYLE
+        </h1>
+        <a href="./booking.html" class="btn btn-primary heroButton"
+          >Book Now</a
+        >
+      </div>
+    </section>
+
+    <section id="about" class="aboutSection">
+      <div class="aboutMediaContainer">
+        <video autoplay muted loop playsinline class="aboutVideo">
+          <source src="../Videos/file.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="aboutTextContainer">
+        <h2>ABOUT<br />BASE FIT<br />STUDIO</h2>
+        <p>
+          This is a space to share more about your business: who's behind it,
+          what it does and what this site has to offer. It's an opportunity to
+          tell the story behind the business or describe a special service or
+          product it offers. You can use this section to share your company's
+          history or highlight a particular feature that sets it apart from
+          competitors.
+        </p>
+        <p>
+          Let the writing speak for itself. Keep a consistent tone and voice
+          throughout the website to stay true to the brand image and give
+          visitors a taste of the company's values and personality.
+        </p>
+        <a href="about.html" class="btn btn-primary">Read More</a>
+      </div>
+    </section>
+
+    <section id="classes" class="classesSection">
+      <h2 class="sectionTitle">OUR CLASSES</h2>
+      <div class="classesGrid">
+        <div class="classCard">
+          <div class="cardImageWrapper">
+            <img
+              src="../Photos/c837a6_53c6d6ebe0334236b5e8a1f779210c8a~mv2.avif"
+              alt="Base Endurance"
+            />
+          </div>
+          <h3>Base Endurance</h3>
+          <p class="price">$35</p>
+          <a href="./booking.html" class="btn purpleButton">Book Now</a>
+        </div>
+
+        <div class="classCard">
+          <div class="cardImageWrapper">
+            <img
+              src="../Photos/c837a6_e863b155f5344d22ae8ce63ef9a7bb52~mv2.avif"
+              alt="Base HIIT"
+            />
+          </div>
+          <h3>Base HIIT</h3>
+          <p class="price">$35</p>
+          <a href="./booking.html" class="btn purpleButton">Book Now</a>
+        </div>
+
+        <div class="classCard">
+          <div class="cardImageWrapper">
+            <img
+              src="../Photos/11062b_ead1a4e10809426fa1412da6d535abb2~mv2.avif"
+              alt="Base Strength"
+            />
+          </div>
+          <h3>Base Strength</h3>
+          <p class="price">$35</p>
+          <a href="./booking.html" class="btn purpleButton">Book Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="transformBanner">
+      <h2>JOIN BASE AND<br />TRANSFORM YOUR BODY<br />AND MIND</h2>
+    </section>
+
+    <section class="featuresSection">
+      <div class="featureRow">
+        <div class="featureImageWrapper">
+          <img src="../Photos/Battle Rope Workout (.avif" alt="Community" />
+        </div>
+        <div class="featureTextWrapper lightBackground">
+          <h2>COMMUNITY</h2>
+          <p>
+            This is the space to highlight the benefits you offer and what
+            clients can gain from choosing your services. Focus on the value you
+            deliver and solutions you can offer.
+          </p>
+        </div>
+      </div>
+
+      <div class="featureRow reverse">
+        <div class="featureImageWrapper">
+          <img src="../Photos/Fitness Training Session (2).avif" alt="Motivation" />
+        </div>
+        <div class="featureTextWrapper darkBackground">
+          <h2>MOTIVATION</h2>
+          <p>
+            This is the space to highlight the benefits you offer and what
+            clients can gain from choosing your services. Focus on the value you
+            deliver and solutions you can offer.
+          </p>
+        </div>
+      </div>
+
+      <div class="featureRow">
+        <div class="featureImageWrapper">
+          <img src="../Photos/Fitness Training Session (3).avif" alt="Results" />
+        </div>
+        <div class="featureTextWrapper lightBackground">
+          <h2>RESULTS</h2>
+          <p>
+            This is the space to highlight the benefits you offer and what
+            clients can gain from choosing your services. Focus on the value you
+            deliver and solutions you can offer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mobileAppSection">
+      <div class="appCard">
+        <h2>JOIN US ON MOBILE!</h2>
+        <p>Download the app to easily stay updated on the go.</p>
+        <div class="storeButtons">
+          <a href="#;" class="storeButton">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.09c.66-.8 1.11-1.92.99-3.04-.96.04-2.12.64-2.8 1.44-.61.71-1.14 1.86-1 2.97 1.07.08 2.15-.57 2.81-1.37z"
+              />
+            </svg>
+            <div><span>Download on the</span><strong>App Store</strong></div>
+          </a>
+          <a href="#"; class="storeButton">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M3 20.5v-17c0-.55.34-1 .85-1.17.16-.05.34-.08.52-.08.35 0 .7.13.97.39l9.66 8.5-2.88 2.88L3 20.5zm1.5-16.14v15.28l7.64-7.64L4.5 4.36zm14.1 6.81l-2.45-1.42-2.54 2.54 2.54 2.54 2.47-1.42c.76-.44.76-1.8 0-2.24zm-4.14 3.96l-2.3-2.3-7.51 7.51c.32.25.74.34 1.15.22.18-.05.35-.15.49-.29l8.17-5.14z"
+              />
+            </svg>
+            <div><span>GET IT ON</span><strong>Google Play</strong></div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <div class="contactContainer" id="contact">
+      <div class="contactLeft">
+        <h1>LET'S GET<br />MOVING</h1>
+        <p>Sign Up For Updates</p>
+      </div>
+
+      <div class="contactRight">
+        <form>
+          <div class="formRow">
+            <div class="formGroup">
+              <label for="firstName">First name *</label>
+              <input type="text" id="firstName" required />
+            </div>
+            <div class="formGroup">
+              <label for="lastName">Last name *</label>
+              <input type="text" id="lastName" required />
+            </div>
+          </div>
+
+          <div class="formRow">
+            <div class="formGroup">
+              <label for="email">Email *</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="formGroup">
+              <label for="phone">Phone</label>
+              <div class="phoneInputWrapper">
+                <select
+                  class="phoneCountrySelect"
+                  id="phoneCountry"
+                  aria-label="Country calling code"
+                >
+                  <option value="+1" selected>US/CA +1</option>
+                  <option value="+44">UK +44</option>
+                  <option value="+61">Australia +61</option>
+                  <option value="+64">New Zealand +64</option>
+                  <option value="+33">France +33</option>
+                  <option value="+49">Germany +49</option>
+                  <option value="+91">India +91</option>
+                  <option value="+353">Ireland +353</option>
+                  <option value="+81">Japan +81</option>
+                  <option value="+52">Mexico +52</option>
+                  <option value="+27">South Africa +27</option>
+                  <option value="+971">UAE +971</option>
+                </select>
+                <input
+                  type="tel"
+                  id="phone"
+                  inputmode="tel"
+                  autocomplete="tel-national"
+                  placeholder="Number"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="formGroup fullWidth">
+            <label for="message">Type your message here...</label>
+            <textarea id="message" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="submitButton">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <section class="gallerySection">
+      <div class="galleryGrid">
+        <div class="galleryCard">
+          <img src="../Photos/box.avif" alt="Boxing training" />
+        </div>
+        <div class="galleryCard">
+          <img src="../Photos/ww.avif" alt="Battle ropes workout" />
+        </div>
+        <div class="galleryCard">
+          <img src="../Photos/work.avif" alt="Dumbbell row" />
+        </div>
+        <div class="galleryCard">
+          <img src="../Photos/jump.avif" alt="Medicine ball workout" />
+        </div>
+      </div>
+    </section>
+
+    <footer class="siteFooter">
+      <div class="footerTop">
+        <div class="footerBrand">
+          <h2 class="footerLogo">BASE <span>FIT</span></h2>
+          <a href="./booking.html" class="btn whitePillButton"
+            >Book a Trial Class Now</a
+          >
+        </div>
+
+        <div class="footerColumn">
+          <h3>VISIT US</h3>
+          <p>500 Terry Francine Street<br />San Francisco,<br />CA 94158</p>
+        </div>
+
+        <div class="footerColumn">
+          <h3>CONTACT</h3>
+          <p>Email: info@mysite.com</p>
+          <p>Tel: 123-456-7890</p>
+          <p>Fax: 123-456-7890</p>
+          <div class="socialIcons">
+            <a href="javascript:void(0);" class="socialIcon"
+              ><span>📷</span></a
+            >
+            <a href="javascript:void(0);" class="socialIcon"
+              ><span>🌐</span></a
+            >
+            <a href="javascript:void(0);" class="socialIcon"
+              ><span>facebook</span></a
+            >
+          </div>
+        </div>
+
+        <div class="footerColumn">
+          <h3>EXPLORE</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="javascript:void(0);">Classes</a></li>
+            <li><a href="./membership.html">Plans</a></li>
+            <li><a href="javascript:void(0);">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footerBottom">
+        <div class="legalLinks">
+          <a href="javascript:void(0);">Privacy Policy</a>
+          <span class="divider">|</span>
+          <a href="javascript:void(0);">Refund Policy</a>
+          <span class="divider">|</span>
+          <a href="javascript:void(0);">Terms & Conditions</a>
+          <span class="divider">|</span>
+          <a href="javascript:void(0);">Accessibility Statement</a>
+        </div>
+        <div class="copyright">
+          © 2035 by Base Fit Studio. Powered and Secured on Wix
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <div id="cart" class="cartModal">
+      <a href="#" class="cartBackdrop" aria-label="Close cart"></a>
+      <aside class="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+        <header class="cartHeader">
+          <h2 id="cartTitle">Cart <span class="cartItemCount">(0 items)</span></h2>
+          <a href="#" class="cartClose" aria-label="Close cart">X</a>
+        </header>
+        <p class="cartEmptyMessage">Your cart is empty.</p>
+      </aside>
+    </div>
+  </body>
+</html>
