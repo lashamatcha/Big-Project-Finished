@@ -584,33 +584,82 @@ video {
   }
 }
 
-@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
 @keyframes rise-in {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-html:root { scroll-behavior: smooth; }
-body { animation: fade-in 0.6s ease-out; }
-.navbar, h1, h2, h3, h4, p, li { animation: rise-in 0.65s ease-out; }
-img, video {
-  animation: fade-in 0.8s ease-out;
-  transition: transform 0.45s ease, filter 0.45s ease;
+html:root {
+  scroll-behavior: smooth;
 }
-img:hover, video:hover {
+body {
+  animation: fade-in 0.6s ease-out;
+}
+.navbar,
+h1,
+h2,
+h3,
+h4,
+p,
+li {
+  animation: rise-in 0.65s ease-out;
+}
+img,
+video {
+  animation: fade-in 0.8s ease-out;
+  transition:
+    transform 0.45s ease,
+    filter 0.45s ease;
+}
+img:hover,
+video:hover {
   transform: scale(1.06);
   filter: saturate(1.08);
 }
-a, button {
-  transition: transform 0.25s ease, color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+a,
+button {
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease,
+    background-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
-a:hover, button:hover { transform: translateY(-2px); }
-.navLinks li a { transition: color 0.25s ease, transform 0.25s ease; }
-.btn { transition: transform 0.25s ease, opacity 0.2s ease; }
+a:hover,
+button:hover {
+  transform: translateY(-2px);
+}
+.navLinks li a {
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+.btn {
+  transition:
+    transform 0.25s ease,
+    opacity 0.2s ease;
+}
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
@@ -659,40 +708,100 @@ a:hover, button:hover { transform: translateY(-2px); }
 }
 
 @keyframes about-slide-left {
-  from { opacity: 0; transform: translateX(-32px); }
-  to { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 @keyframes about-slide-right {
-  from { opacity: 0; transform: translateX(32px); }
-  to { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 @keyframes about-zoom {
-  from { object-position: 48% center; }
-  to { object-position: 54% center; }
+  from {
+    object-position: 48% center;
+  }
+  to {
+    object-position: 54% center;
+  }
 }
 @keyframes scroll-reveal {
-  from { opacity: 0.25; }
-  to { opacity: 1; }
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
-.heroVideo { animation: about-zoom 16s ease-in-out infinite alternate; }
-.bannerOverlay { animation: fade-in 1.2s ease-out both; }
-.aboutTextContainer h2 { animation: about-slide-left 0.8s 0.12s ease-out both; }
-.aboutSubtitle { animation: about-slide-left 0.7s 0.24s ease-out both; }
-.aboutTextContainer p { animation: rise-in 0.65s 0.32s ease-out both; }
-.aboutTextContainer p:nth-of-type(2) { animation-delay: 0.44s; }
-.aboutTextContainer p:nth-of-type(3) { animation-delay: 0.56s; }
-.aboutImageContainer { animation: about-slide-right 0.9s 0.22s ease-out both; }
-.aboutImage { transition: transform 0.8s ease, filter 0.6s ease; }
-.aboutImageContainer:hover .aboutImage { transform: scale(1.08); filter: saturate(1.15); }
-.socialIcon { transition: transform 0.3s ease, color 0.3s ease; }
-.socialIcon:hover { transform: translateY(-4px) rotate(10deg) scale(1.12); }
-.footerColumn { animation: rise-in 0.65s ease-out both; }
-.footerColumn:nth-child(2) { animation-delay: 0.1s; }
-.footerColumn:nth-child(3) { animation-delay: 0.2s; }
-.footerColumn:nth-child(4) { animation-delay: 0.3s; }
+.heroVideo {
+  animation: about-zoom 16s ease-in-out infinite alternate;
+}
+.bannerOverlay {
+  animation: fade-in 1.2s ease-out both;
+}
+.aboutTextContainer h2 {
+  animation: about-slide-left 0.8s 0.12s ease-out both;
+}
+.aboutSubtitle {
+  animation: about-slide-left 0.7s 0.24s ease-out both;
+}
+.aboutTextContainer p {
+  animation: rise-in 0.65s 0.32s ease-out both;
+}
+.aboutTextContainer p:nth-of-type(2) {
+  animation-delay: 0.44s;
+}
+.aboutTextContainer p:nth-of-type(3) {
+  animation-delay: 0.56s;
+}
+.aboutImageContainer {
+  animation: about-slide-right 0.9s 0.22s ease-out both;
+}
+.aboutImage {
+  transition:
+    transform 0.8s ease,
+    filter 0.6s ease;
+}
+.aboutImageContainer:hover .aboutImage {
+  transform: scale(1.08);
+  filter: saturate(1.15);
+}
+.socialIcon {
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+.socialIcon:hover {
+  transform: translateY(-4px) rotate(10deg) scale(1.12);
+}
+.footerColumn {
+  animation: rise-in 0.65s ease-out both;
+}
+.footerColumn:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.footerColumn:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.footerColumn:nth-child(4) {
+  animation-delay: 0.3s;
+}
 .btn:hover,
-.whitePillButton:hover { transform: translateY(-4px) scale(1.03); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22); }
+.whitePillButton:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
 
 @supports (animation-timeline: view()) {
   .trainerSection {
@@ -703,7 +812,9 @@ a:hover, button:hover { transform: translateY(-2px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
+  *,
+  *::before,
+  *::after {
     animation-delay: 0s !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;

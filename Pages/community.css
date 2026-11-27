@@ -31,17 +31,22 @@
 .communityHero {
   min-height: 660px;
   display: grid;
-  grid-template-columns: 1.1fr .9fr;
+  grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   gap: 48px;
   padding: 72px clamp(24px, 8vw, 120px);
   overflow: hidden;
-  background: linear-gradient(125deg, rgb(7, 8, 25) 0%, rgb(23, 19, 45) 52%, rgb(42, 23, 83) 100%);
+  background: linear-gradient(
+    125deg,
+    rgb(7, 8, 25) 0%,
+    rgb(23, 19, 45) 52%,
+    rgb(42, 23, 83) 100%
+  );
 }
 
 .communityHeroCopy {
   max-width: 650px;
-  animation: communityRise 800ms cubic-bezier(.2,.8,.2,1) both;
+  animation: communityRise 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 .communityEyebrow {
@@ -65,7 +70,7 @@
   margin: 0;
   font-size: clamp(48px, 7vw, 92px);
   font-weight: 900;
-  line-height: .96;
+  line-height: 0.96;
   letter-spacing: -4px;
 }
 
@@ -98,12 +103,14 @@
   color: rgb(255, 255, 255);
   font-weight: 800;
   text-decoration: none;
-  transition: transform 220ms ease, box-shadow 220ms ease;
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
 }
 
 .communityButton:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(128, 83, 255, .4);
+  box-shadow: 0 10px 24px rgba(128, 83, 255, 0.4);
   color: rgb(255, 255, 255);
 }
 
@@ -123,7 +130,7 @@
   gap: 10px 22px;
   margin-top: 40px;
   padding-top: 18px;
-  border-top: 1px solid rgba(255,255,255,.25);
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
@@ -143,7 +150,7 @@
   height: 300px;
   border-radius: 50%;
   background: rgb(128, 83, 255);
-  box-shadow: 0 22px 60px rgba(128, 83, 255, .35);
+  box-shadow: 0 22px 60px rgba(128, 83, 255, 0.35);
 }
 
 .communityVisualCard {
@@ -156,10 +163,15 @@
   flex-direction: column;
   justify-content: space-between;
   padding: 28px;
-  border: 8px solid rgba(255,255,255,.55);
+  border: 8px solid rgba(255, 255, 255, 0.55);
   border-radius: 30px;
-  background: linear-gradient(150deg, rgb(128, 83, 255), rgb(90, 53, 186) 58%, rgb(241, 90, 49));
-  box-shadow: 0 24px 55px rgba(54, 35, 91, .24);
+  background: linear-gradient(
+    150deg,
+    rgb(128, 83, 255),
+    rgb(90, 53, 186) 58%,
+    rgb(241, 90, 49)
+  );
+  box-shadow: 0 24px 55px rgba(54, 35, 91, 0.24);
   color: rgb(255, 255, 255);
   transform: translate(-50%, -50%) rotate(-5deg);
 }
@@ -173,7 +185,7 @@
 .communityVisualCard strong {
   font-size: clamp(42px, 5vw, 64px);
   font-weight: 900;
-  line-height: .9;
+  line-height: 0.9;
 }
 
 .communitySticker {
@@ -249,8 +261,10 @@
   padding: 26px;
   border-radius: 24px;
   color: rgb(255, 255, 255);
-  animation: communityRise 700ms cubic-bezier(.2,.8,.2,1) both;
-  transition: transform 260ms ease, box-shadow 260ms ease;
+  animation: communityRise 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  transition:
+    transform 260ms ease,
+    box-shadow 260ms ease;
 }
 
 .programCard:nth-child(2) {
@@ -263,22 +277,22 @@
 
 .programCard:hover {
   transform: translateY(-8px) rotate(1deg);
-  box-shadow: 0 18px 32px rgba(128, 83, 255, .2);
+  box-shadow: 0 18px 32px rgba(128, 83, 255, 0.2);
 }
 
 .programStrength {
   background: linear-gradient(145deg, rgb(36, 27, 66), rgb(23, 21, 40));
-  border: 1px solid rgba(128,83,255,.38);
+  border: 1px solid rgba(128, 83, 255, 0.38);
 }
 
 .programMove {
   background: linear-gradient(145deg, rgb(58, 28, 53), rgb(33, 21, 43));
-  border: 1px solid rgba(241,90,49,.42);
+  border: 1px solid rgba(241, 90, 49, 0.42);
 }
 
 .programReset {
   background: linear-gradient(145deg, rgb(32, 32, 71), rgb(21, 22, 44));
-  border: 1px solid rgba(169,145,255,.38);
+  border: 1px solid rgba(169, 145, 255, 0.38);
 }
 
 .programNumber {
@@ -333,7 +347,12 @@
   padding: clamp(32px, 6vw, 72px);
   overflow: hidden;
   border-radius: 30px;
-  background: linear-gradient(115deg, rgb(23, 19, 45), rgb(52, 32, 102) 58%, rgb(128, 83, 255));
+  background: linear-gradient(
+    115deg,
+    rgb(23, 19, 45),
+    rgb(52, 32, 102) 58%,
+    rgb(128, 83, 255)
+  );
   color: rgb(255, 255, 255);
 }
 
@@ -361,7 +380,7 @@
   width: 150px;
   height: 150px;
   place-content: center;
-  border: 5px solid rgba(255,255,255,.8);
+  border: 5px solid rgba(255, 255, 255, 0.8);
   border-radius: 50%;
   background: rgb(241, 90, 49);
   color: rgb(255, 255, 255);
@@ -374,17 +393,30 @@
 }
 
 @keyframes communityRise {
-  from { opacity: 0; translate: 0 22px; }
-  to { opacity: 1; translate: 0 0; }
+  from {
+    opacity: 0;
+    translate: 0 22px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
 }
 
 @keyframes communityFloat {
-  0%, 100% { translate: 0 0; }
-  50% { translate: 0 -9px; }
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -9px;
+  }
 }
 
 @keyframes communitySpin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @media (max-width: 900px) {
@@ -423,7 +455,7 @@
     height: 40px;
     place-items: center;
     margin-left: auto;
-    border: 1px solid rgba(255,255,255,.35);
+    border: 1px solid rgba(255, 255, 255, 0.35);
     border-radius: 6px;
     cursor: pointer;
   }
@@ -437,7 +469,7 @@
     display: none !important;
     padding: 18px 20px 22px;
     background: rgb(25, 21, 38);
-    border-top: 1px solid rgba(255,255,255,.12);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   .communityMenuToggle:checked ~ #communityNavbar {
@@ -535,8 +567,8 @@
   *,
   *::before,
   *::after {
-    animation-duration: .01ms !important;
+    animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: .01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

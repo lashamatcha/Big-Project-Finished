@@ -15,9 +15,16 @@
     <link rel="stylesheet" href="cart.css" />
   </head>
   <body>
-    <nav class="navbar navbar-expand-md navbar-dark" aria-label="Main navigation">
+    <nav
+      class="navbar navbar-expand-md navbar-dark"
+      aria-label="Main navigation"
+    >
       <div class="container-fluid p-0">
-        <a class="navbar-brand logo" href="./index.html#home" aria-label="BASE FIT home">
+        <a
+          class="navbar-brand logo"
+          href="./index.html#home"
+          aria-label="BASE FIT home"
+        >
           <img
             src="../Photos/c837a6_4ab2db6cb7924a9dad99fc989c8cbd52~mv2.png"
             alt="BASE FIT"
@@ -37,23 +44,48 @@
         </button>
         <div class="collapse navbar-collapse" id="baseFitNavbar">
           <ul class="navbar-nav navLinks mb-0">
-            <li class="nav-item"><a class="nav-link" href="./index.html#home">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="./classes.html">Classes</a></li>
-            <li class="nav-item"><a class="nav-link" href="./membership.html">Plans</a></li>
-            <li class="nav-item"><a class="nav-link" href="./gaming.html">Gaming</a></li>
-            <li class="nav-item"><a class="nav-link" href="./community.html">Community</a></li>
-            <li class="nav-item"><a class="nav-link" href="./index.html#contact">Contact</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./classes.html">Classes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./membership.html">Plans</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./gaming.html">Gaming</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./community.html">Community</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./index.html#contact">Contact</a>
+            </li>
           </ul>
           <div class="navActions">
             <a href="./login.html" class="loginLink" aria-current="page">
-              <svg class="userIcon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2a5 5 0 105 5 5 5 0 00-5-5zm0 8a3 3 0 113-3 3 3 0 01-3 3zm0 4c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z" />
+              <svg
+                class="userIcon"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2a5 5 0 105 5 5 5 0 00-5-5zm0 8a3 3 0 113-3 3 3 0 01-3 3zm0 4c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5z"
+                />
               </svg>
               Log In
             </a>
-            <a href="#cart" class="cartLink">CART <span class="cartCount">0</span></a>
-            <a href="./membership.html" class="btn btn-primary navButton">Membership</a>
+            <a href="#cart" class="cartLink"
+              >CART <span class="cartCount">0</span></a
+            >
+            <a href="./membership.html" class="btn btn-primary navButton"
+              >Membership</a
+            >
           </div>
         </div>
       </div>
@@ -68,7 +100,9 @@
           <div class="loginFormContent">
             <p class="loginEyebrow">MEMBER PORTAL</p>
             <h1 id="loginTitle">WELCOME BACK</h1>
-            <p class="loginIntro">Sign in to manage your classes and membership.</p>
+            <p class="loginIntro">
+              Sign in to manage your classes and membership.
+            </p>
 
             <form class="loginForm" action="#" method="post">
               <div class="loginField">
@@ -97,7 +131,12 @@
                     placeholder="Enter your password"
                     required
                   />
-                  <button type="button" class="passwordToggle" aria-label="Show password" aria-controls="loginPassword">
+                  <button
+                    type="button"
+                    class="passwordToggle"
+                    aria-label="Show password"
+                    aria-controls="loginPassword"
+                  >
                     Show
                   </button>
                 </div>
@@ -146,7 +185,10 @@
         const isHidden = passwordInput.type === "password";
         passwordInput.type = isHidden ? "text" : "password";
         passwordToggle.textContent = isHidden ? "Hide" : "Show";
-        passwordToggle.setAttribute("aria-label", isHidden ? "Hide password" : "Show password");
+        passwordToggle.setAttribute(
+          "aria-label",
+          isHidden ? "Hide password" : "Show password",
+        );
       });
 
       loginForm.addEventListener("submit", (event) => {
@@ -156,9 +198,16 @@
     </script>
     <div id="cart" class="cartModal">
       <a href="#" class="cartBackdrop" aria-label="Close cart"></a>
-      <aside class="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <aside
+        class="cartDrawer"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cartTitle"
+      >
         <header class="cartHeader">
-          <h2 id="cartTitle">Cart <span class="cartItemCount">(0 items)</span></h2>
+          <h2 id="cartTitle">
+            Cart <span class="cartItemCount">(0 items)</span>
+          </h2>
           <a href="#" class="cartClose" aria-label="Close cart">&times;</a>
         </header>
         <p class="cartEmptyMessage">Your cart is empty.</p>
