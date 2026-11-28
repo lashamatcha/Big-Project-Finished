@@ -149,9 +149,3 @@
     padding: 22px 20px;
   }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .cartDrawer {
-    animation: none;
-  }
-}

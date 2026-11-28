@@ -787,8 +787,7 @@ textarea:focus {
     gap: 15px;
     text-align: center;
   }
-}
-@media (max-width: 900px) {
+
   .galleryGrid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -985,7 +984,7 @@ video {
   }
 }
 
-@media (max-width: 767.98px) {
+@media (max-width: 768px) {
   .heroSection {
     min-height: 72vh;
     min-height: 72svh;
@@ -1156,6 +1155,7 @@ video {
   .storeButton {
     width: 100%;
     max-width: none;
+    flex: 0 0 auto;
   }
 
   .formRow {
@@ -1195,15 +1195,15 @@ video {
 
   .legalLinks {
     gap: 6px;
-    font-size: 0.7rem;
+    font-size: 0.6rem;
   }
 }
 
-@media (min-width: 768px) and (max-width: 992px) {
+@media (min-width: 768px) and (max-width: 1200px) {
   .navbar {
     flex-wrap: nowrap;
     gap: 12px;
-    padding: 12px 20px;
+    padding: 12px 19px;
   }
 
   .navbar .container-fluid {
@@ -1211,26 +1211,26 @@ video {
   }
 
   .brandLogo {
-    height: 32px;
+    height: 26px;
   }
 
   .navLinks {
-    gap: 8px;
+    gap: 1px;
   }
 
   .navLinks li a {
-    font-size: 0.82rem;
+    font-size: 0.72rem;
   }
 
   .navActions {
     flex-wrap: nowrap;
-    gap: 10px;
-    font-size: 0.75rem;
+    gap: 6px;
+    font-size: 0.68rem;
   }
 
   .navActions .btn {
-    padding: 8px 10px;
-    font-size: 0.75rem;
+    padding: 8px 8px;
+    font-size: 0.55rem;
   }
 }
 
@@ -1390,8 +1390,13 @@ button:hover {
     animation-delay: 0s !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+    animation-timeline: auto !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .cartDrawer {
+    animation: none !important;
   }
 }
 
@@ -1646,17 +1651,6 @@ button:hover {
     animation: scroll-reveal linear both;
     animation-timeline: view();
     animation-range: entry 0% cover 32%;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-delay: 0s !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
   }
 }
 

@@ -308,25 +308,25 @@ a {
   }
 
   .brandLogo {
-    height: 32px;
+    height: 26px;
   }
 
   .navLinks {
-    gap: 8px;
+    gap: 1px;
   }
 
   .navLinks li a {
-    font-size: 0.82rem;
+    font-size: 0.72rem;
   }
 
   .navActions {
-    gap: 10px;
-    font-size: 0.75rem;
+    gap: 6px;
+    font-size: 0.68rem;
   }
 
   .navActions .btn {
-    padding: 8px 10px;
-    font-size: 0.75rem;
+    padding: 8px 8px;
+    font-size: 0.55rem;
   }
 
   .classContent {
@@ -543,21 +543,6 @@ button:hover {
   transform: translateY(-5px);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
 }
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  *,
-  *::before,
-  *::after {
-    animation-delay: 0s !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-
 @media (max-width: 360px) {
   .navbar {
     gap: 8px;
